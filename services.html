@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — MCON Buildrz</title>
+  <meta name="description" content="MCON Buildrz offers residential, commercial, interior, and exterior construction services across the Greater Toronto Area." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     NAV
+════════════════════════════════════════════ -->
+<nav class="nav scrolled" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.jpg" alt="MCON Buildrz" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="quote.html">Request Quote</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:4165550182" class="nav-phone">
+        <i class="fa-solid fa-phone"></i> (416) 555-0182
+      </a>
+      <a href="quote.html" class="btn btn-primary" style="padding:10px 22px;font-size:14px;">Free Quote</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="quote.html">Request Quote</a>
+  <a href="tel:4165550182"><i class="fa-solid fa-phone" style="color:var(--accent);margin-right:8px;"></i>(416) 555-0182</a>
+  <a href="quote.html" class="btn btn-primary">Get Free Quote</a>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     PAGE HERO
+════════════════════════════════════════════ -->
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="page-hero-breadcrumb">
+        <a href="index.html">Home</a>
+        <span><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></span>
+        <span>Services</span>
+      </div>
+      <div class="badge" style="margin:0 auto 20px;display:table;">What We Build</div>
+      <h1>OUR <span class="text-accent">SERVICES</span></h1>
+      <p>From the ground up to the finishing touch — MCON Buildrz delivers complete construction solutions across the Greater Toronto Area.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     SERVICES NAV PILLS
+════════════════════════════════════════════ -->
+<div style="background:var(--bg-card);border-bottom:1px solid var(--border);position:sticky;top:var(--nav-h);z-index:100;">
+  <div class="container">
+    <div style="display:flex;gap:8px;padding:16px 0;overflow-x:auto;scrollbar-width:none;">
+      <a href="#residential" class="btn btn-outline" style="padding:9px 20px;font-size:13px;white-space:nowrap;">
+        <i class="fa-solid fa-house"></i> Residential
+      </a>
+      <a href="#commercial" class="btn btn-outline" style="padding:9px 20px;font-size:13px;white-space:nowrap;">
+        <i class="fa-solid fa-building"></i> Commercial
+      </a>
+      <a href="#interior" class="btn btn-outline" style="padding:9px 20px;font-size:13px;white-space:nowrap;">
+        <i class="fa-solid fa-paintbrush"></i> Interior
+      </a>
+      <a href="#exterior" class="btn btn-outline" style="padding:9px 20px;font-size:13px;white-space:nowrap;">
+        <i class="fa-solid fa-hammer"></i> Exterior
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     RESIDENTIAL
+════════════════════════════════════════════ -->
+<section class="svc-section" id="residential">
+  <div class="container">
+
+    <div class="svc-sec-hdr reveal">
+      <div class="svc-sec-icon"><i class="fa-solid fa-house"></i></div>
+      <div class="svc-sec-title">
+        <div class="badge">01 / Residential</div>
+        <h2>RESIDENTIAL CONSTRUCTION</h2>
+        <p>Your home is the most personal project you'll ever undertake. MCON Buildrz brings your vision to life with precision craftsmanship, premium materials, and unwavering attention to every detail — from the foundation to the rooftop.</p>
+      </div>
+    </div>
+
+    <div class="sub-grid">
+      <div class="sub-card reveal">
+        <i class="fa-solid fa-house-chimney"></i>
+        <h4>Custom Home Builds</h4>
+        <p>Full-service custom home construction from site preparation to final handover. We build homes designed to your exact specifications and lifestyle.</p>
+      </div>
+      <div class="sub-card reveal reveal-d1">
+        <i class="fa-solid fa-arrows-up-down-left-right"></i>
+        <h4>Home Additions &amp; Extensions</h4>
+        <p>Need more space? We seamlessly integrate additions — second storeys, room extensions, garage conversions — to match your existing structure.</p>
+      </div>
+      <div class="sub-card reveal reveal-d2">
+        <i class="fa-solid fa-city"></i>
+        <h4>Multi-Unit Residential</h4>
+        <p>Duplexes, triplexes, and small residential complexes built to Ontario building code with maximum efficiency and quality.</p>
+      </div>
+      <div class="sub-card reveal reveal-d3">
+        <i class="fa-solid fa-layer-group"></i>
+        <h4>Basement Development</h4>
+        <p>Unlock your home's full potential. We transform unfinished basements into livable, legal, and stunning spaces.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;" class="reveal">
+      <a href="quote.html" class="btn btn-primary">
+        Get a Residential Quote <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     COMMERCIAL
+════════════════════════════════════════════ -->
+<section class="svc-section" id="commercial" style="background:var(--bg-2);">
+  <div class="container">
+
+    <div class="svc-sec-hdr reveal">
+      <div class="svc-sec-icon"><i class="fa-solid fa-building"></i></div>
+      <div class="svc-sec-title">
+        <div class="badge">02 / Commercial</div>
+        <h2>COMMERCIAL CONSTRUCTION</h2>
+        <p>Your business deserves a space that works as hard as you do. MCON Buildrz delivers commercial builds that meet strict timelines, code requirements, and the functional demands of your industry — without compromising on quality.</p>
+      </div>
+    </div>
+
+    <div class="sub-grid">
+      <div class="sub-card reveal">
+        <i class="fa-solid fa-briefcase"></i>
+        <h4>Office Construction</h4>
+        <p>Modern, productive office environments built to your floor plan — from open-concept co-working spaces to private corporate suites.</p>
+      </div>
+      <div class="sub-card reveal reveal-d1">
+        <i class="fa-solid fa-store"></i>
+        <h4>Retail &amp; Hospitality</h4>
+        <p>Restaurants, cafes, retail stores, and showrooms designed to attract customers and built to endure heavy daily use.</p>
+      </div>
+      <div class="sub-card reveal reveal-d2">
+        <i class="fa-solid fa-warehouse"></i>
+        <h4>Industrial &amp; Warehouse</h4>
+        <p>Functional industrial facilities, storage warehouses, and light manufacturing spaces built for operational efficiency.</p>
+      </div>
+      <div class="sub-card reveal reveal-d3">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+        <h4>Tenant Improvements</h4>
+        <p>Adapting leased commercial spaces to your business's unique requirements — fast, clean, and on budget.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;" class="reveal">
+      <a href="quote.html" class="btn btn-primary">
+        Get a Commercial Quote <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     INTERIOR
+════════════════════════════════════════════ -->
+<section class="svc-section" id="interior">
+  <div class="container">
+
+    <div class="svc-sec-hdr reveal">
+      <div class="svc-sec-icon"><i class="fa-solid fa-paintbrush"></i></div>
+      <div class="svc-sec-title">
+        <div class="badge">03 / Interior</div>
+        <h2>INTERIOR CONSTRUCTION</h2>
+        <p>Great spaces aren't just built — they're crafted. Our interior construction team brings fresh life to residential and commercial interiors through expert remodelling, full renovation, and professional fit-out services.</p>
+      </div>
+    </div>
+
+    <div class="sub-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">
+
+      <!-- Remodelling -->
+      <div class="sub-card reveal" style="border-color:rgba(244,124,32,0.15);">
+        <i class="fa-solid fa-rotate"></i>
+        <h4>Remodelling</h4>
+        <p>Structural changes that reshape your space — moving walls, reconfiguring layouts, changing room functions, and modernizing outdated floor plans to meet today's lifestyle.</p>
+        <div style="margin-top:16px;">
+          <div style="font-size:12px;font-weight:600;color:var(--accent);margin-bottom:10px;letter-spacing:0.05em;">INCLUDES</div>
+          <ul style="font-size:13px;color:var(--text-2);display:flex;flex-direction:column;gap:6px;">
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Kitchen remodelling</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Bathroom remodelling</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Open-concept conversions</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Layout reconfiguration</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Renovation -->
+      <div class="sub-card reveal reveal-d1" style="border-color:rgba(244,124,32,0.15);">
+        <i class="fa-solid fa-star-half-stroke"></i>
+        <h4>Renovation</h4>
+        <p>Reviving and restoring existing spaces to their best possible condition — updating finishes, replacing worn elements, and elevating the overall aesthetic and functionality.</p>
+        <div style="margin-top:16px;">
+          <div style="font-size:12px;font-weight:600;color:var(--accent);margin-bottom:10px;letter-spacing:0.05em;">INCLUDES</div>
+          <ul style="font-size:13px;color:var(--text-2);display:flex;flex-direction:column;gap:6px;">
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Flooring replacement</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Drywall &amp; painting</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Cabinetry &amp; millwork</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Fixture &amp; trim updates</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Interior Fit-Out -->
+      <div class="sub-card reveal reveal-d2" style="border-color:rgba(244,124,32,0.15);">
+        <i class="fa-solid fa-couch"></i>
+        <h4>Interior Fit-Out</h4>
+        <p>Taking raw shell spaces and transforming them into fully functional, finished, and beautifully appointed interiors ready for occupancy — residential or commercial.</p>
+        <div style="margin-top:16px;">
+          <div style="font-size:12px;font-weight:600;color:var(--accent);margin-bottom:10px;letter-spacing:0.05em;">INCLUDES</div>
+          <ul style="font-size:13px;color:var(--text-2);display:flex;flex-direction:column;gap:6px;">
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Category A &amp; B fit-outs</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Partitioning &amp; ceilings</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>M&amp;E coordination</li>
+            <li><i class="fa-solid fa-check" style="color:var(--accent);margin-right:8px;font-size:11px;"></i>Furniture &amp; finishes</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:40px;" class="reveal">
+      <a href="quote.html" class="btn btn-primary">
+        Get an Interior Quote <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     EXTERIOR
+════════════════════════════════════════════ -->
+<section class="svc-section" id="exterior" style="background:var(--bg-2);">
+  <div class="container">
+
+    <div class="svc-sec-hdr reveal">
+      <div class="svc-sec-icon"><i class="fa-solid fa-hammer"></i></div>
+      <div class="svc-sec-title">
+        <div class="badge">04 / Exterior</div>
+        <h2>EXTERIOR CONSTRUCTION</h2>
+        <p>Your exterior is the first thing people see. MCON Buildrz protects, enhances, and elevates the outside of your property with durable materials, expert installation, and a sharp eye for curb appeal.</p>
+      </div>
+    </div>
+
+    <div class="sub-grid">
+      <div class="sub-card reveal">
+        <i class="fa-solid fa-grip-lines"></i>
+        <h4>Siding Installation</h4>
+        <p>Vinyl, fibre cement, wood, and composite siding installed with precision for lasting protection and stunning curb appeal in every GTA weather condition.</p>
+      </div>
+      <div class="sub-card reveal reveal-d1">
+        <i class="fa-solid fa-house-chimney-crack"></i>
+        <h4>Roof Repair</h4>
+        <p>Leaks, damaged shingles, flashing issues, and full roof replacements — we diagnose and fix every roofing problem with durable, code-compliant materials.</p>
+      </div>
+      <div class="sub-card reveal reveal-d2">
+        <i class="fa-solid fa-table-cells-large"></i>
+        <h4>Deck Construction</h4>
+        <p>Custom decks and outdoor living structures built in pressure-treated wood, composite decking, or PVC — designed to maximize your outdoor space and property value.</p>
+      </div>
+      <div class="sub-card reveal reveal-d3">
+        <i class="fa-solid fa-border-all"></i>
+        <h4>Fencing Installation</h4>
+        <p>Privacy fences, decorative fencing, and perimeter security solutions in wood, vinyl, aluminum, and chain-link — installed cleanly and built to last.</p>
+      </div>
+      <div class="sub-card reveal">
+        <i class="fa-solid fa-spray-can-sparkles"></i>
+        <h4>Exterior Painting</h4>
+        <p>Professional exterior painting that protects your home from the elements while dramatically improving its appearance. Proper prep, premium paint, flawless finish.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:40px;" class="reveal">
+      <a href="quote.html" class="btn btn-primary">
+        Get an Exterior Quote <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     WHY MCON
+════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="sec-hdr center reveal">
+      <div class="badge">Why Choose Us</div>
+      <h2 class="sec-title">THE MCON DIFFERENCE</h2>
+      <p class="sec-sub">We don't just build structures — we build relationships, trust, and results that stand the test of time.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;">
+      <div class="sub-card reveal" style="text-align:center;padding:40px 28px;">
+        <i class="fa-solid fa-certificate" style="font-size:36px;margin-bottom:20px;display:block;"></i>
+        <h4 style="margin-bottom:10px;font-size:17px;">Ontario Licensed</h4>
+        <p>Fully licensed by the Ontario College of Trades and in full compliance with local building codes and regulations.</p>
+      </div>
+      <div class="sub-card reveal reveal-d1" style="text-align:center;padding:40px 28px;">
+        <i class="fa-solid fa-dollar-sign" style="font-size:36px;margin-bottom:20px;display:block;"></i>
+        <h4 style="margin-bottom:10px;font-size:17px;">No Hidden Costs</h4>
+        <p>Every quote is itemized and transparent. What we quote is what you pay — no surprises at the end of the project.</p>
+      </div>
+      <div class="sub-card reveal reveal-d2" style="text-align:center;padding:40px 28px;">
+        <i class="fa-solid fa-headset" style="font-size:36px;margin-bottom:20px;display:block;"></i>
+        <h4 style="margin-bottom:10px;font-size:17px;">Dedicated Support</h4>
+        <p>A single point of contact for your entire project. Real people, real responses — not automated emails.</p>
+      </div>
+      <div class="sub-card reveal reveal-d3" style="text-align:center;padding:40px 28px;">
+        <i class="fa-solid fa-leaf" style="font-size:36px;margin-bottom:20px;display:block;"></i>
+        <h4 style="margin-bottom:10px;font-size:17px;">Sustainable Practices</h4>
+        <p>We minimize waste, responsibly dispose of materials, and recommend eco-friendly options wherever possible.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     CTA
+════════════════════════════════════════════ -->
+<section class="section cta-section">
+  <div class="cta-watermark">BUILD</div>
+  <div class="container">
+    <div class="reveal">
+      <div class="badge" style="margin:0 auto 28px;display:table;">Start Today</div>
+      <h2>READY TO START<br>YOUR <span class="text-accent">PROJECT?</span></h2>
+      <p>Tell us about your project and get a detailed, no-obligation quote within 24 hours.</p>
+      <div class="cta-btns">
+        <a href="quote.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-file-lines"></i> Request Free Quote
+        </a>
+        <a href="tel:4165550182" class="btn btn-outline btn-lg">
+          <i class="fa-solid fa-phone"></i> (416) 555-0182
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">
+          <img src="logo.jpg" alt="MCON Buildrz" />
+        </a>
+        <p>Building the Greater Toronto Area's future through precision craftsmanship, unwavering integrity, and construction excellence — one project at a time.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-h">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="quote.html">Request Quote</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-h">Services</div>
+        <ul class="footer-links">
+          <li><a href="#residential">Residential</a></li>
+          <li><a href="#commercial">Commercial</a></li>
+          <li><a href="#interior">Interior</a></li>
+          <li><a href="#exterior">Exterior</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-h">Contact Us</div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>(416) 555-0182</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>info@mconbuildrz.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Greater Toronto Area,<br>Ontario, Canada</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-regular fa-clock"></i>
+          <span>Mon–Fri: 8am – 6pm<br>Sat: 9am – 3pm</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 MCON Buildrz. All rights reserved. Founded by Dikshit Batra.</p>
+      <p style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end;">
+        <span>Licensed &amp; Insured · Ontario, Canada</span>
+        <span style="color:var(--text-3);">·</span>
+        <span>Powered by <a href="#" style="color:var(--accent);font-weight:600;">PixelCarve Digital</a></span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

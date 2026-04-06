@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCON Buildrz — GTA's Premier Construction Company</title>
+  <meta name="description" content="MCON Buildrz is the Greater Toronto Area's trusted construction company offering residential, commercial, interior, and exterior construction services." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     NAV
+════════════════════════════════════════════ -->
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.jpg" alt="MCON Buildrz" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="quote.html">Request Quote</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:4165550182" class="nav-phone">
+        <i class="fa-solid fa-phone"></i> (416) 555-0182
+      </a>
+      <a href="quote.html" class="btn btn-primary" style="padding:10px 22px;font-size:14px;">Free Quote</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="quote.html">Request Quote</a>
+  <a href="tel:4165550182"><i class="fa-solid fa-phone" style="color:var(--accent);margin-right:8px;"></i>(416) 555-0182</a>
+  <a href="quote.html" class="btn btn-primary">Get Free Quote</a>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Left -->
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <div class="line"></div>
+          <span>GTA's Premier Construction Company</span>
+        </div>
+        <h1>
+          BUILDING
+          <em>THE GTA'S</em>
+          FUTURE
+        </h1>
+        <p class="hero-desc">
+          From dream homes to commercial towers — MCON Buildrz delivers precision-crafted construction across the Greater Toronto Area. Quality built on trust, excellence built on experience.
+        </p>
+        <div class="hero-actions">
+          <a href="services.html" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-hard-hat"></i> Explore Services
+          </a>
+          <a href="quote.html" class="btn btn-outline btn-lg">
+            Get Free Quote <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stats">
+          <div class="h-stat">
+            <span class="num" data-count="150" data-suffix="+">0</span>
+            <span class="lbl">Projects Completed</span>
+          </div>
+          <div class="h-stat">
+            <span class="num" data-count="5" data-suffix="+">0</span>
+            <span class="lbl">Years in Business</span>
+          </div>
+          <div class="h-stat">
+            <span class="num" data-count="500" data-suffix="+">0</span>
+            <span class="lbl">Happy Clients</span>
+          </div>
+          <div class="h-stat">
+            <span class="num" data-count="98" data-suffix="%">0</span>
+            <span class="lbl">Satisfaction Rate</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div class="hero-card">
+        <div class="hc-badge">
+          <i class="fa-solid fa-shield-check"></i> GTA Licensed &amp; Insured
+        </div>
+        <div class="hc-services">
+          <div class="hc-service">
+            <i class="fa-solid fa-house"></i>
+            <span>Residential</span>
+          </div>
+          <div class="hc-service">
+            <i class="fa-solid fa-building"></i>
+            <span>Commercial</span>
+          </div>
+          <div class="hc-service">
+            <i class="fa-solid fa-paintbrush"></i>
+            <span>Interior</span>
+          </div>
+          <div class="hc-service">
+            <i class="fa-solid fa-hammer"></i>
+            <span>Exterior</span>
+          </div>
+        </div>
+        <div class="hc-divider"></div>
+        <div class="hc-founder">
+          <div class="founder-avatar">DB</div>
+          <div>
+            <div class="founder-name">Dikshit Batra</div>
+            <div class="founder-title">Founder &amp; CEO, MCON Buildrz</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     STATS BAR
+════════════════════════════════════════════ -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat-block reveal">
+        <span class="n" data-count="150" data-suffix="+">0</span>
+        <div class="l">Projects Completed</div>
+      </div>
+      <div class="stat-block reveal reveal-d1">
+        <span class="n" data-count="5" data-suffix="+">0</span>
+        <div class="l">Years in Business</div>
+      </div>
+      <div class="stat-block reveal reveal-d2">
+        <span class="n" data-count="500" data-suffix="+">0</span>
+        <div class="l">Satisfied Clients</div>
+      </div>
+      <div class="stat-block reveal reveal-d3">
+        <span class="n" data-count="98" data-suffix="%">0</span>
+        <div class="l">Client Satisfaction</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="reveal">
+        <div class="badge">About MCON Buildrz</div>
+        <h2 class="sec-title">GTA's TRUSTED<br>CONSTRUCTION<br>PARTNER</h2>
+        <p class="sec-sub" style="margin-bottom:20px;">
+          Founded by <strong>Dikshit Batra</strong>, MCON Buildrz has grown to become the Greater Toronto Area's most trusted name in construction. With over 5 years in business and 150+ completed projects, we bring unmatched expertise to every build.
+        </p>
+        <p class="sec-sub" style="margin-bottom:36px;">
+          Whether you're building your dream home, expanding your business, or transforming your space from the inside out — our team delivers precision craftsmanship and results that last.
+        </p>
+        <a href="quote.html" class="btn btn-primary">
+          Start Your Project <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="feat-list">
+        <div class="feat-item reveal reveal-d1">
+          <div class="feat-icon"><i class="fa-solid fa-shield-check"></i></div>
+          <div class="feat-text">
+            <h4>Licensed &amp; Fully Insured</h4>
+            <p>Certified across all of Ontario. Your project is fully protected from day one.</p>
+          </div>
+        </div>
+        <div class="feat-item reveal reveal-d2">
+          <div class="feat-icon"><i class="fa-solid fa-clock"></i></div>
+          <div class="feat-text">
+            <h4>On-Time, Every Time</h4>
+            <p>We respect your schedule with transparent timelines and consistent progress updates.</p>
+          </div>
+        </div>
+        <div class="feat-item reveal reveal-d3">
+          <div class="feat-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+          <div class="feat-text">
+            <h4>Transparent Pricing</h4>
+            <p>Detailed, itemized quotes with zero hidden fees. You know exactly what you're paying for.</p>
+          </div>
+        </div>
+        <div class="feat-item reveal reveal-d4">
+          <div class="feat-icon"><i class="fa-solid fa-award"></i></div>
+          <div class="feat-text">
+            <h4>Workmanship Guaranteed</h4>
+            <p>Every project is backed by our quality guarantee and post-completion support.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     SERVICES OVERVIEW
+════════════════════════════════════════════ -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="sec-hdr center reveal">
+      <div class="badge">What We Build</div>
+      <h2 class="sec-title">OUR SERVICES</h2>
+      <p class="sec-sub">Comprehensive construction solutions across the GTA — from foundation to finish.</p>
+    </div>
+
+    <div class="services-grid">
+      <a href="services.html#residential" class="svc-card reveal">
+        <div class="svc-icon"><i class="fa-solid fa-house"></i></div>
+        <h3>Residential Construction</h3>
+        <p>Custom homes, additions, and new builds crafted to your vision with precision and care for every detail.</p>
+        <div class="svc-tags">
+          <span class="tag">Custom Homes</span>
+          <span class="tag">Additions</span>
+          <span class="tag">New Builds</span>
+        </div>
+      </a>
+      <a href="services.html#commercial" class="svc-card reveal reveal-d1">
+        <div class="svc-icon"><i class="fa-solid fa-building"></i></div>
+        <h3>Commercial Construction</h3>
+        <p>Offices, retail spaces, and commercial projects built to the highest industry standards and on schedule.</p>
+        <div class="svc-tags">
+          <span class="tag">Offices</span>
+          <span class="tag">Retail</span>
+          <span class="tag">Industrial</span>
+        </div>
+      </a>
+      <a href="services.html#interior" class="svc-card reveal reveal-d2">
+        <div class="svc-icon"><i class="fa-solid fa-paintbrush"></i></div>
+        <h3>Interior Construction</h3>
+        <p>Transforming spaces through expert remodelling, renovation, and fit-out — beautiful from every angle.</p>
+        <div class="svc-tags">
+          <span class="tag">Remodelling</span>
+          <span class="tag">Renovation</span>
+          <span class="tag">Fit-Out</span>
+        </div>
+      </a>
+      <a href="services.html#exterior" class="svc-card reveal reveal-d3">
+        <div class="svc-icon"><i class="fa-solid fa-hammer"></i></div>
+        <h3>Exterior Construction</h3>
+        <p>Siding, roofing, decks, fencing, and painting — protecting and enhancing your property's exterior.</p>
+        <div class="svc-tags">
+          <span class="tag">Siding</span>
+          <span class="tag">Roofing</span>
+          <span class="tag">Decks</span>
+        </div>
+      </a>
+    </div>
+
+    <div style="text-align:center;margin-top:48px;" class="reveal">
+      <a href="services.html" class="btn btn-outline btn-lg">
+        View All Services <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     PROCESS
+════════════════════════════════════════════ -->
+<section class="section" style="background:var(--bg-2);">
+  <div class="container">
+    <div class="sec-hdr center reveal">
+      <div class="badge">How We Work</div>
+      <h2 class="sec-title">OUR PROCESS</h2>
+      <p class="sec-sub">A streamlined, four-step approach to delivering exceptional results — every single time.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="proc-step reveal">
+        <div class="step-num">01</div>
+        <h4>Free Consultation</h4>
+        <p>We sit down with you to understand your vision, goals, and budget. No pressure — just honest conversation.</p>
+      </div>
+      <div class="proc-step reveal reveal-d1">
+        <div class="step-num">02</div>
+        <h4>Detailed Quote</h4>
+        <p>Receive a transparent, itemized quote with no hidden costs. Everything is laid out clearly upfront.</p>
+      </div>
+      <div class="proc-step reveal reveal-d2">
+        <div class="step-num">03</div>
+        <h4>Expert Execution</h4>
+        <p>Our skilled team gets to work with regular updates, quality checkpoints, and zero compromise on standards.</p>
+      </div>
+      <div class="proc-step reveal reveal-d3">
+        <div class="step-num">04</div>
+        <h4>Final Walkthrough</h4>
+        <p>We walk through every inch of the completed project together to ensure your total satisfaction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="sec-hdr center reveal">
+      <div class="badge">Client Stories</div>
+      <h2 class="sec-title">WHAT OUR CLIENTS SAY</h2>
+      <p class="sec-sub">Don't take our word for it — hear from homeowners and business owners across the GTA.</p>
+    </div>
+
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"MCON Buildrz completely transformed our basement renovation. Dikshit's team was professional, on time, and the quality was beyond what we expected. Absolutely recommend them!"</p>
+        <div class="testi-author">
+          <div class="t-avatar">SR</div>
+          <div>
+            <div class="t-name">Suraj Rawat</div>
+            <div class="t-role">Homeowner, Mississauga</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-d1">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"We hired MCON for our commercial office fit-out in downtown Toronto. Incredibly efficient, spotless workmanship, and they finished 3 days ahead of schedule. Stellar team."</p>
+        <div class="testi-author">
+          <div class="t-avatar">AP</div>
+          <div>
+            <div class="t-name">Ananya Patel</div>
+            <div class="t-role">Business Owner, Toronto</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-d2">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Our deck and exterior siding look absolutely stunning. Top-notch craftsmanship, very fair pricing, and the whole process was seamless. MCON Buildrz is now our go-to for everything."</p>
+        <div class="testi-author">
+          <div class="t-avatar">MK</div>
+          <div>
+            <div class="t-name">Michael Kim</div>
+            <div class="t-role">Homeowner, Brampton</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     CTA
+════════════════════════════════════════════ -->
+<section class="section cta-section">
+  <div class="cta-watermark">MCON BUILDRZ</div>
+  <div class="container">
+    <div class="reveal">
+      <div class="badge" style="margin:0 auto 28px;display:table;">Ready to Build?</div>
+      <h2>LET'S BUILD SOMETHING<br><span class="text-accent">EXTRAORDINARY</span></h2>
+      <p>Get a free consultation and detailed quote from the GTA's most trusted construction team.</p>
+      <div class="cta-btns">
+        <a href="quote.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-file-lines"></i> Request Free Quote
+        </a>
+        <a href="tel:4165550182" class="btn btn-outline btn-lg">
+          <i class="fa-solid fa-phone"></i> Call Us Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">
+          <img src="logo.jpg" alt="MCON Buildrz" />
+        </a>
+        <p>Building the Greater Toronto Area's future through precision craftsmanship, unwavering integrity, and construction excellence — one project at a time.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-h">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="quote.html">Request Quote</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-h">Services</div>
+        <ul class="footer-links">
+          <li><a href="services.html#residential">Residential</a></li>
+          <li><a href="services.html#commercial">Commercial</a></li>
+          <li><a href="services.html#interior">Interior</a></li>
+          <li><a href="services.html#exterior">Exterior</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-h">Contact Us</div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>(416) 555-0182</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>info@mconbuildrz.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Greater Toronto Area,<br>Ontario, Canada</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-regular fa-clock"></i>
+          <span>Mon–Fri: 8am – 6pm<br>Sat: 9am – 3pm</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 MCON Buildrz. All rights reserved. Founded by Dikshit Batra.</p>
+      <p style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end;">
+        <span>Licensed &amp; Insured · Ontario, Canada</span>
+        <span style="color:var(--text-3);">·</span>
+        <span>Powered by <a href="#" style="color:var(--accent);font-weight:600;">PixelCarve Digital</a></span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
